@@ -1,0 +1,26 @@
+# Byte-code files
+*.pyc
+__pycache__/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+# Virtual environment
+# .venv/
+# env/
+venv/
+# build artifacts
+dist/
+build/
+*.egg-info/
+# packaging
+.python-version
+Pipfile.lock
+poetry.lock
+uv.lock
+# IDE specific files
+.idea/  # Pycharm
+.vscode/ # VS Code
+# Operating System files
+.DS_Store
+# Temporary files
+*.log
+*.tmp
